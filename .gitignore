@@ -1,0 +1,9 @@
+# virtual environment
+myenv/
+.env
+
+.env/
+# python caches
+__pycache__/
+# VS Code
+.vscode/
